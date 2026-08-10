@@ -1,0 +1,19 @@
+.app {
+  text-align: center;
+  padding: 50px;
+}
+
+.app h1 {
+  color: blue;
+}
+
+.app p {
+  font-size: 20px;
+}
+
+.app button {
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+}
